@@ -1,0 +1,11 @@
+{
+  "weekly_focus": [
+    { "area": "CS 1301 (Coding Practice)", "minutes": 240 },
+    { "area": "Math (MATH 1113)",          "minutes": 180 },
+    { "area": "English Essays",            "minutes": 120 },
+    { "area": "History Readings",          "minutes": 90 },
+    { "area": "Track Practice",            "minutes": 300 },
+    { "area": "Clubs & Leadership",        "minutes": 200 },
+    { "area": "Personal Coding Projects",  "minutes": 150 }
+  ]
+}
